@@ -9,8 +9,29 @@ The code/config changes are required in following repositories.
 
 # Registry Harvest Service
 
+Update the `curl` command in `docker/entrypoint.sh` file as follows (with options to pass user name and password)
+
+```bash
+
+echo "Waiting for Elasticsearch registry path to be available..."  1>&2
+# TODO Warning: Use the default username and password only for testing purposes in local setup
+while [[ "$(curl -s -o /dev/null -w ''%{http_code}'' "${ES_URL}"/registry  -u 'admin:admin' --insecure)" != "200" ]]; do
+  sleep 1
+done
+
+```
 
 # Registry Loader
+
+1. Update the `registry-manager load-data` command in the `docker/entrypoint.sh` as follows to path `-auth /etc/es-auth.cfg`.
+
+```bash
+
+# Load data into Elasticsearch
+echo "Loading harvested data into Elasticsearch ..." 1>&2
+registry-manager load-data -dir /tmp/harvest/out/ -es "$ES_URL" -force -auth /etc/es-auth.cfg
+
+```
 
 
 # Registry
