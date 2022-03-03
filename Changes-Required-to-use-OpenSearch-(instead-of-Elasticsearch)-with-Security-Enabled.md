@@ -33,6 +33,19 @@ registry-manager load-data -dir /tmp/harvest/out/ -es "$ES_URL" -force -auth /et
 
 ```
 
+2. Update the `docker/test/cfg/harvest-test-config.xml` to pass `auth="/etc/es-auth.cfg"` to registry as follows.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<harvest nodeName="PDS_ENG">
+  <directories>
+    <path>/data</path>
+  </directories>
+  <registry url="https://elasticsearch:9200" index="registry" auth="/etc/es-auth.cfg" />
+  <autogenFields/>
+</harvest>
+```
+
 
 # Registry
  
