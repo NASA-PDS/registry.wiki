@@ -1,4 +1,6 @@
-# Introduction
+# Changes Required to use OpenSearch (instead of Elasticsearch) with Security Enabled
+
+## Introduction
 
 This page explains the code/config changes required to use OpenSearch (instead of Elasticsearch) with security enabled.
 
@@ -7,7 +9,7 @@ The code/config changes are required in following repositories.
 2. https://github.com/NASA-PDS/registry-loader
 3. https://github.com/NASA-PDS/registry
 
-# Registry Harvest Service
+## Registry Harvest Service
 
 Update the `curl` command in `docker/entrypoint.sh` file as follows (with options to pass user name and password)
 
@@ -21,7 +23,7 @@ done
 
 ```
 
-# Registry Loader
+## Registry Loader
 
 1. Update the `registry-manager load-data` command in the `docker/entrypoint.sh` to pass `-auth /etc/es-auth.cfg`.
 
