@@ -282,3 +282,29 @@ echo "Creating registry and data dictionary indices..." 1>&2
 registry-manager create-registry -es "$ES_URL" -auth /etc/es-auth.cfg
 
 ```
+
+10. Update `curl` command in `docker/scripts/registry-api-waits-for-elasticsearch.sh` as follows to pass credentials.
+
+```bash
+
+echo "Waiting for Elasticsearch to launch..."  1>&2
+# TODO Warning: Use the default username and password only for testing purposes in local setup
+while ! curl --output /dev/null --silent --head --fail "$ES_URL" -u 'admin:admin' --insecure; do
+  echo "waiting for elasticsearch" 1>&2
+  sleep 1
+done
+
+```
+
+11. Update `curl` command in `docker/scripts/registry-loader-waits-for-elasticsearch.sh` as follows to pass credentials.
+
+```bash
+
+echo "Waiting for Elasticsearch to launch..."  1>&2
+# TODO Warning: Use the default username and password only for testing purposes in local setup
+while ! curl --output /dev/null --silent --head --fail "$ES_URL" -u 'admin:admin' --insecure; do
+  echo "waiting for elasticsearch" 1>&2
+  sleep 1
+done
+
+```
