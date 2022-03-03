@@ -9,6 +9,18 @@ The code/config changes are required in following repositories.
 2. https://github.com/NASA-PDS/registry-loader
 3. https://github.com/NASA-PDS/registry
 
+## Relevant branches and DRAFT pull requests
+
+1. https://github.com/NASA-PDS/registry-harvest-service branch: ppds-registry-app-250-opensearch-test
+   https://github.com/NASA-PDS/registry-harvest-service/pull/19
+
+2. https://github.com/NASA-PDS/registry-loader branch: pds-registry-app-250-opensearch-test
+   https://github.com/NASA-PDS/registry-loader/pull/6
+
+3. https://github.com/NASA-PDS/registry branch: pds-registry-app-250-opensearch-test
+   https://github.com/NASA-PDS/registry/pull/28
+
+
 ## Registry Harvest Service
 
 Update the `curl` command in `docker/entrypoint.sh` file as follows (with options to pass user name and password)
