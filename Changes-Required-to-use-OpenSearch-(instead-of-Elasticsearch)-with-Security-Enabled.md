@@ -133,12 +133,13 @@ password = admin
 
 6. Update the following properties in `docker/default-config/harvest-server.cfg`.
 
+```properties
 # Elasticsearch URL
 es.url = https://elasticsearch:9200
 
 # Elasticsearch authentication file
 es.authFile = /etc/es-auth.cfg
-
+```
 
 7. Add new file `docker/default-config/opensearch.yml`.
 
