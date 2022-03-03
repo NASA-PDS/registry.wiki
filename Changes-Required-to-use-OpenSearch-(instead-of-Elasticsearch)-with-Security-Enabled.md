@@ -23,7 +23,7 @@ done
 
 # Registry Loader
 
-1. Update the `registry-manager load-data` command in the `docker/entrypoint.sh` as follows to path `-auth /etc/es-auth.cfg`.
+1. Update the `registry-manager load-data` command in the `docker/entrypoint.sh` to pass `-auth /etc/es-auth.cfg`.
 
 ```bash
 
@@ -33,7 +33,7 @@ registry-manager load-data -dir /tmp/harvest/out/ -es "$ES_URL" -force -auth /et
 
 ```
 
-2. Update the `docker/test/cfg/harvest-test-config.xml` to pass `auth="/etc/es-auth.cfg"` to registry as follows.
+2. Update the `docker/test/cfg/harvest-test-config.xml` to pass `auth="/etc/es-auth.cfg"` to registry
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -49,3 +49,15 @@ registry-manager load-data -dir /tmp/harvest/out/ -es "$ES_URL" -force -auth /et
 
 # Registry
  
+1. Update following variables in `docker/.env`.
+
+```bash
+# Docker image of Elasticsearch/OpenSearch
+ES_IMAGE=opensearchproject/opensearch:1.1.0
+
+# Elasticsearch URL (the host name is the Elasticsearch service name specified in the docker compose)
+ES_URL=https://elasticsearch:9200
+```
+
+
+
