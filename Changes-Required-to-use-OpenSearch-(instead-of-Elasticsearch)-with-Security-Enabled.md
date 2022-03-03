@@ -91,6 +91,7 @@ rm node1.csr
 
 ```
 
+
 `docker/certs/.gitignore`
 ```bash
 # Ignore everything in this directory
@@ -98,5 +99,22 @@ rm node1.csr
 # Except following files
 !.gitignore
 !generate-certs.sh
+```
+
+3. Update following properties in `docker/default-config/application.properties`.
+
+```properties
+elasticSearch.username=admin
+elasticSearch.password=admin
+elasticSearch.ssl=true
+```
+
+4. Add new file `docker/default-config/es-auth.cfg`.
+
+```properties
+trust.self-signed = true
+# TODO Warning: Use the default username and password only for testing purposes in local setup
+user = admin
+password = admin 
 ```
 
