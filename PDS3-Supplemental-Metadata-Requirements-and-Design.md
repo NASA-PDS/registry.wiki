@@ -31,7 +31,17 @@
 <Table_Mappings>
   <unique_id_reference>PRODUCT_ID</>
   <Field_Mapping>
-    <source_table_field_reference>TARGET_NAME</>
+    <source_table_field_reference>TARGET_NAME_1</>
+    <destination_pds4_metadata>Target_Indentification.target_name</>
+    <!-- we will want to figure out how to get the identifier -->
+  </Field_Mapping>
+  <Field_Mapping>
+    <source_table_field_reference>TARGET_NAME_2</>
+    <destination_pds4_metadata>Target_Indentification.target_name</>
+    <!-- we will want to figure out how to get the identifier -->
+  </Field_Mapping>
+  <Field_Mapping>
+    <source_table_field_reference>TARGET_NAME_3</>
     <destination_pds4_metadata>Target_Indentification.target_name</>
     <!-- we will want to figure out how to get the identifier -->
   </Field_Mapping>
@@ -54,7 +64,7 @@
 </Table_Mappings>
 ```
 
-   * `<local_identifier_reference>` - Reference to the field in the table that is the unique identifier. To be combined with LID from data set from (1) to form the products LID, e.g. `urn:nasa:pds:context_pds3:data_set:data_set.msl-m-hazcam-2-edr-v1.0:some-hazcam-product-id`
+   * `<unique_id_reference>` - Reference to the field in the table that is the unique identifier. To be combined with LID from data set from (1) to form the products LID, e.g. `urn:nasa:pds:context_pds3:data_set:data_set.msl-m-hazcam-2-edr-v1.0:some-hazcam-product-id`
 
 
 
