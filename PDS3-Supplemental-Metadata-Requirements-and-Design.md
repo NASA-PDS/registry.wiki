@@ -41,12 +41,14 @@
     <!-- we will want to figure out how to get the identifier and Observing_System_Component.type -->
   </Field_Mapping>
   <Field_Mapping>
-    <source_table_field_reference>INSTRUMENT_NAME</>
-    <destination_pds4_metadata>Observing_System_Component.name</>
+    <source_table_field_reference>START_DATE_TIME</>
+    <destination_pds4_metadata>Time_Coordinates.start_date_time</>
+    <!-- will need to use time translation here -->
   </Field_Mapping>
   <Field_Mapping>
-    <source_table_field_reference>START_DATE_TIME</>
+    <source_table_field_reference>STOP_DATE_TIME</>
     <destination_pds4_metadata>Time_Coordinates.stop_date_time</>
+    <!-- will need to use time translation here -->
   </Field_Mapping>
   ...
 </Table_Mappings>
