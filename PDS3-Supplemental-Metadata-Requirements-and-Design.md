@@ -1,4 +1,4 @@
-# PDS3 Supplemental Metadata Requirements
+# PDS3 Supplemental Metadata Design
 
 ## General Requirements
 1. Each PDS3 Product Metadata Supplemental must be associated with 1 instrument only.
