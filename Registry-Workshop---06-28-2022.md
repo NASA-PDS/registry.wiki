@@ -1,4 +1,3 @@
-# Registry Workshop - 06/28/2022
 Walk through a basic procedure for publishing data to your PDS Node Registry.
 
 Meeting Recording: https://jpl.webex.com/jpl/ldr.php?RCID=5e8a6ef8c4de62963b71ab22f39f0964
@@ -212,6 +211,8 @@ curl -u tloubrieu_en 'https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-
 registry-manager delete-data -es https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-2.es.amazonaws.com:443 -auth auth.cfg -packageId 3e755f49-0cde-4d80-bfe8-020fa6537a36
 ```
 
-
-
-
+# References
+* [Registry documentation](https://nasa-pds.github.io/registry/)
+* [Registry 101 presentation from March 2021](https://docs.google.com/presentation/d/1kAf1S-OGIwSB5_B8ohq-AFtjDQZShz23zdi-KoPEV8M/edit?usp=sharing)
+* [Registry Intro from JUICE Workshop from May 2021](https://docs.google.com/presentation/d/197QXTjjCGBR2_AXYRqP0PWxnmixLtBaqozxBoK3m780/edit?usp=sharing)
+* [Data Services Update from Nov 2021 (includes AWS architecture)](https://docs.google.com/presentation/d/1rkfLlipQ5lc5iP0frk8Uay0jbj-gjUOD/edit?usp=sharing&ouid=111291853515250351941&rtpof=true&sd=true)
