@@ -1,6 +1,9 @@
-# How to publish your data in PDS ?
+# Registry Workshop - 06/28/2022
+Walk through a basic procedure for publishing data to your PDS Node Registry.
 
-(Record the workshop on webex)
+Meeting Recording: TBD
+
+# How to publish your data in PDS ?
 
 ## Prerequisites
 
@@ -13,7 +16,7 @@ See installation guide https://nasa-pds.github.io/registry/install/tools.html#to
 * Registry Manager
 * Harvest
 
-See Online Docs Here
+[See Online Docs Here](https://nasa-pds.github.io/registry/install/tools.html#tools)
 
 ### Check your access to your OpenSearch database
 
@@ -43,39 +46,21 @@ Enter host password for user 'tloubrieu_en':
 
 OpenSearch Endpoints:
 
-Node
-Opensearch URI
-Opensearch Dashboard URI (aka Kibana)
-ATM
-https://search-atm-prod-mkvgzojag2ta65bnotqdpopzju.us-west-2.es.amazonaws.com
-https://search-atm-prod-mkvgzojag2ta65bnotqdpopzju.us-west-2.es.amazonaws.com/_dashboards
-EN
-https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-2.es.amazonaws.com
-https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-2.es.amazonaws.com/_dashboards
-GEO
-https://search-geo-prod-6iz6lwiw6luyffpsq52ndsrtbu.us-west-2.es.amazonaws.com
-https://search-geo-prod-6iz6lwiw6luyffpsq52ndsrtbu.us-west-2.es.amazonaws.com/_dashboards
-IMG
-https://search-img-prod-tlnl5qlzgk5iknwhiemnc6aogy.us-west-2.es.amazonaws.com
-https://search-img-prod-tlnl5qlzgk5iknwhiemnc6aogy.us-west-2.es.amazonaws.com/_dashboards
-NAIF
-https://search-naif-prod-pm7hsg36wqejex3whlnpj3d6ma.us-west-2.es.amazonaws.com
-https://search-naif-prod-pm7hsg36wqejex3whlnpj3d6ma.us-west-2.es.amazonaws.com/_dashboards
-RMS
-https://search-rms-prod-hgkpolys7ww6cdoogbx5gsfy6m.us-west-2.es.amazonaws.com
-https://search-rms-prod-hgkpolys7ww6cdoogbx5gsfy6m.us-west-2.es.amazonaws.com/_dashboards
-SBN (PSI)
-https://search-sbnpsi-prod-egowc5td43xn744siksghckq4i.us-west-2.es.amazonaws.com
-https://search-sbnpsi-prod-egowc5td43xn744siksghckq4i.us-west-2.es.amazonaws.com/_dashboards
-SBN (UMD)
-https://search-sbnpsi-prod-egowc5td43xn744siksghckq4i.us-west-2.es.amazonaws.com
-https://search-sbnpsi-prod-egowc5td43xn744siksghckq4i.us-west-2.es.amazonaws.com/_dashboards
-
+| Node | OpenSearch URI | OpenSearch Dashboard URI (aka [Kibana](https://aws.amazon.com/opensearch-service/the-elk-stack/kibana/)) |
+|------|----------------|---------------------------------------|
+| ATM | https://search-atm-prod-mkvgzojag2ta65bnotqdpopzju.us-west-2.es.amazonaws.com | https://search-atm-prod-mkvgzojag2ta65bnotqdpopzju.us-west-2.es.amazonaws.com/_dashboards |
+| EN | https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-2.es.amazonaws.com | https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-2.es.amazonaws.com/_dashboards | 
+| GEO | https://search-geo-prod-6iz6lwiw6luyffpsq52ndsrtbu.us-west-2.es.amazonaws.com | https://search-geo-prod-6iz6lwiw6luyffpsq52ndsrtbu.us-west-2.es.amazonaws.com/_dashboards |
+| IMG | https://search-img-prod-tlnl5qlzgk5iknwhiemnc6aogy.us-west-2.es.amazonaws.com | https://search-img-prod-tlnl5qlzgk5iknwhiemnc6aogy.us-west-2.es.amazonaws.com/_dashboards |
+| NAIF | https://search-naif-prod-pm7hsg36wqejex3whlnpj3d6ma.us-west-2.es.amazonaws.com | https://search-naif-prod-pm7hsg36wqejex3whlnpj3d6ma.us-west-2.es.amazonaws.com/_dashboards | 
+| RMS | https://search-rms-prod-hgkpolys7ww6cdoogbx5gsfy6m.us-west-2.es.amazonaws.com | https://search-rms-prod-hgkpolys7ww6cdoogbx5gsfy6m.us-west-2.es.amazonaws.com/_dashboards |
+| SBN (PSI) | https://search-sbnpsi-prod-egowc5td43xn744siksghckq4i.us-west-2.es.amazonaws.com | https://search-sbnpsi-prod-egowc5td43xn744siksghckq4i.us-west-2.es.amazonaws.com/_dashboards |
+| SBN (UMD) | https://search-sbnpsi-prod-egowc5td43xn744siksghckq4i.us-west-2.es.amazonaws.com | https://search-sbnpsi-prod-egowc5td43xn744siksghckq4i.us-west-2.es.amazonaws.com/_dashboards |
 
 ### Identify the bundle you want to work with
 
-* **lidvid:** (for example urn:nasa:pds:insight_rad::2.1)
-* **local file path:** (for example /Users/loubrieu/Documents/pds/registry_workshop_20220628/data/urn-nasa-pds-insight_rad)
+* **lidvid:** (for example `urn:nasa:pds:insight_rad::2.1`)
+* **local file path:** (for example `/Users/loubrieu/Documents/pds/registry_workshop_20220628/data/urn-nasa-pds-insight_rad`)
 * **Web URL:** (for example https://pds.nasa.gov/data/pds4/test-data/registry/urn-nasa-pds-insight_rad/)
 
 ## Workshop
@@ -95,7 +80,7 @@ password = <you personal password>
 
 * Save the path that that `auth.cfg` file next step, for example: `/Users/loubrieu/Documents/pds/registry_workshop_20220628/auth.cfg`
 
-See Online Docs Here
+[See Online Docs Here](https://nasa-pds.github.io/registry/user/harvest_job_configuration.html#registry-integration)
 
 ### Prepare your harvest configuration file
 
@@ -107,47 +92,39 @@ cp ${HARVEST_HOME}/conf/examples/bundles.xml  jobs/my-bundle-job.xml
 
 * Edit your job file `jobs/my-bundle-job.xml`:
 
-   * Add your node short name, see online docs here
-   * Edit the path where your bundle is, see online docs here
-   * Edit the file’s URL replacement rule, see online docs here
-   * Registry integration, see online docs here (Re-use the path of the auth.cfg file created in Create your OpenSearch Authentication File step above)
-
-
+   * Add your node short name, see [online docs here](https://nasa-pds.github.io/registry/user/harvest_job_configuration.html#node-name)
+   * Edit the path where your bundle is, see [online docs here](https://nasa-pds.github.io/registry/user/harvest_job_configuration.html#process-bundles)
+   * Edit the file’s URL replacement rule, see [online docs here](https://nasa-pds.github.io/registry/user/harvest_job_configuration.html#file-reference-access-url)
+   * Registry integration, see [online docs here](https://nasa-pds.github.io/registry/user/harvest_job_configuration.html#registry-integration) (Re-use the path of the auth.cfg file created in Create your OpenSearch Authentication File step above)
 
 * Example of base URL: 
 
 | IMG Node | https://pds-imaging.jpl.nasa.gov/data/ |
 | EN | https://pds.nasa.gov/data/ |
-…
 
-
-
-
-
-
-Save the path for next step, for example:  ./jobs/my-bundle-job.xml
+Save the path for next step, for example:  `./jobs/my-bundle-job.xml`
  
 ## Load the data in your registry
 ```
 harvest -c jobs/my-bundle-job.xml
 ```
 
-See Online Docs Here
+See [Online Docs Here](https://nasa-pds.github.io/registry/user/load1.html#standalone-harvest-quick-start)
 
 ### Check that the data is available in the OpenSearch database
 
 Get:
-The url of you opensearch database
-the lidvid of your bundle and the url of your bundle
+* The URL of your OpenSearch database
+* The lidvid of your bundle and the URL of your bundle
 
 ```
 curl -u tloubrieu_en 'https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-2.es.amazonaws.com/registry/_search?q={_id:"urn:nasa:pds:insight_rad::2.1"}' \ 
                      | json_pp
 ```
 
-* Check that the file’s Url are reachable
+* Check that the file’s URL are reachable
 
-See Online Docs Here
+[See Online Docs Here](https://nasa-pds.github.io/registry/user/load1.html#standalone-harvest-quick-start)
 
 
 ### Check that the data is visible in the PDS Search API
@@ -155,14 +132,13 @@ See Online Docs Here
 curl https://pds.nasa.gov/api/search-en/1.0/products/urn:nasa:pds:insight_rad::2.1
 ```
 
+**It is not!**
 
-It is not !
+_Why? Because the `archive_status` is “staged”_
 
-Why? Because the status is “staged”
+Find the status in the OpenSearch request result.
 
-Find the status in the opensearch request result.
-
-See Online Docs Here
+See [Online Docs Here](https://nasa-pds.github.io/registry/user/update_status.html#update-archive-status)
 
 ### Update the archive status (registry-manager)
 
@@ -177,7 +153,7 @@ registry-manager set-archive-status -help
 registry-manager set-archive-status -es https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-2.es.amazonaws.com:443 -auth auth.cfg -lidvid urn:nasa:pds:insight_rad::2.1 -status archived
 ```
 
-See Online Docs Here
+See [Online Docs Here](https://nasa-pds.github.io/registry/user/update_status.html)
 
 
 ### Test access through the PDS API
@@ -211,7 +187,7 @@ Query for Bundle’s Products:
 curl https://pds.nasa.gov/api/search/1.0/bundles/urn:nasa:pds:insight_rad::2.1/products
 ```
 
-See Search API User Guide for more details.
+See [Search API User Guide](https://nasa-pds.github.io/pds-api/search-api-user-guide.html) for more details.
 
 ### Delete the data (harvest delete-data):
 If this is test data that you don’t want to leave in your registry.
@@ -222,6 +198,7 @@ If this is test data that you don’t want to leave in your registry.
 curl -u tloubrieu_en 'https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-2.es.amazonaws.com/registry/_search?q={_id:"urn:nasa:pds:insight_rad::2.1"}' \ 
                      | json_pp
 ```
+
 * Then based upon that package ID, you will 
 ```
 registry-manager delete-data -es https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-2.es.amazonaws.com:443 -auth auth.cfg -packageId 3e755f49-0cde-4d80-bfe8-020fa6537a36
