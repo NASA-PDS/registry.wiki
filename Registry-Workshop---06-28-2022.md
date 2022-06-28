@@ -1,7 +1,7 @@
 # Registry Workshop - 06/28/2022
 Walk through a basic procedure for publishing data to your PDS Node Registry.
 
-Meeting Recording: TBD
+Meeting Recording: https://jpl.webex.com/jpl/ldr.php?RCID=5e8a6ef8c4de62963b71ab22f39f0964
 
 # How to publish your data in PDS ?
 
