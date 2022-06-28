@@ -128,8 +128,16 @@ curl -u tloubrieu_en 'https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-
 
 
 ### Check that the data is visible in the PDS Search API
+
+In your node's API:
 ```
 curl https://pds.nasa.gov/api/search-en/1.0/products/urn:nasa:pds:insight_rad::2.1
+```
+See other Node API endpoints: https://nasa-pds.github.io/pds-api/search-api-user-guide/endpoints.html#endpoints 
+
+Across the PDS:
+```
+curl https://pds.nasa.gov/api/search/1.0/products/urn:nasa:pds:insight_rad::2.1
 ```
 
 **It is not!**
