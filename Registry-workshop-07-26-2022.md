@@ -37,7 +37,7 @@ See https://github.com/NASA-PDS/registry-api/issues
 ## New requests
 * Propose the latest endpoint for the API, for users who don’t care/know which version to use and just want the latest, the version wil redirect on the latest version, currently 1.0
 * Cache on cloud front: provide a no-cache hidden parameter or an administration end-point with no cache
-* Clean the old pages from the updated PDS-API documentation
+* Clean the old pages from the updated PDS-API documentation (done)
 
 # Registry discussion topics
 ## Scalable harvest vs command line harvest
