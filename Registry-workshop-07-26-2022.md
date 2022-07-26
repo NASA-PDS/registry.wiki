@@ -11,9 +11,15 @@ It is being replaced by a groups.io list for which you received an invitation:
 
 
 # Development activity
-All https://github.com/NASA-PDS/registry/issues
+Tickets are distributed in the repositories of the different components of the registry
 
-Updated API documentation: https://nasa-pds.github.io/pds-api/
+The overall application tickets can be found here:
+https://github.com/NASA-PDS/registry/issues
+
+
+The API documentation has been improved: https://nasa-pds.github.io/pds-api/
+
+Other specific tickets associated to components of the registry are:
 
 ## Harvest Batch Processing
 See https://github.com/NASA-PDS/harvest/issues
