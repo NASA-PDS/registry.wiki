@@ -1,3 +1,10 @@
+Agenda:
+* Discuss development activity
+* Discuss how to submit issues
+* Review issues / Q&A
+
+Meeting Recording: https://jpl.webex.com/jpl/ldr.php?RCID=5e8a6ef8c4de62963b71ab22f39f0964
+
 # Mailing list
 
 We are using a Google group list which contains many personal emails:
