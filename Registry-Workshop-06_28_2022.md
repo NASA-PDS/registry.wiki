@@ -23,7 +23,7 @@ From an authorized IP on your institution network.
 
 For example:
 ```
-% curl -u tloubrieu_en https://search-en-prod-egowc5td43xn744siksghckq4i.us-west-2.es.amazonaws.com/
+% curl -u tloubrieu_en 'https://search-en-prod-di7dor7quy7qwv3husi2wt5tde.us-west-2.es.amazonaws.com'
 Enter host password for user 'tloubrieu_en':
 {
   "name" : "c297449108b402887f1dfbd4d66c2ea6",
