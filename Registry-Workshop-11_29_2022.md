@@ -34,7 +34,7 @@ Dashboards/requests:
 
 **Matt:** request on all entries referring to a specific LID. 
 
-**Answer:** The following API request enable this:
+**Answer:** The following API request enable this, `urn:nasa:pds:context:investigation:mission.orex` being the LID which references are searched for:
 
 ```
 curl --get 'https://pds.nasa.gov/api/search/1.0/products' \
