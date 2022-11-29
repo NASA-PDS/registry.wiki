@@ -26,4 +26,10 @@ Dashboards/requests:
 - [#130](https://github.com/NASA-PDS/registry/issues/130)
 
 ## Other Q&A
+
+Matt: request on all entries referring to a specific LID. 
+Answer: An example web API request will be send
+
+Dan: what to do when products are superseeded and the artifacts are moved from one location to another.
+Answer: change the path directly in the OpenSearch database or re-ingest all the label updated with new path. If the artifacts are offline we would need a splash page telling that the data is now offline.
  
