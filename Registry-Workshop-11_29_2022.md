@@ -31,10 +31,15 @@ Dashboards/requests:
 
 **Answer:** An example web API request will be send
 
+
+
 **Dan:** what to do when products are superseeded and the artifacts are moved from one location to another.
 
 **Answer:** change the path directly in the OpenSearch database or re-ingest all the label updated with new path. If the artifacts are offline we would need a splash page telling that the data is now offline.
 
+
+
 **Pat:**: is there a superseeded or offline archive status
+
 **Answer:** not yet. That would need a discussion with the DDWG.
  
