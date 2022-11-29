@@ -34,8 +34,14 @@ Dashboards/requests:
 
 **Matt:** request on all entries referring to a specific LID. 
 
-**Answer:** An example web API request will be send
+**Answer:** The following API request enable this:
 
+```
+curl --get 'https://pds.nasa.gov/api/search/1.0/products' \
+    --data-urlencode 'limit=200' \
+    --data-urlencode 'q=((pds:Internal_Reference.pds:lid_reference eq "urn:nasa:pds:context:investigation:mission.orex") or (pds:Internal_Reference.pds:lid_reference like "urn:nasa:pds:context:investigation:mission.orex::*"))' | json_pp
+
+```
 
 
 **Dan:** what to do when products are superseded and the artifacts are moved from one location to another.
