@@ -1,6 +1,11 @@
-# Agenda
+## Agenda:
+* Review of the Registry **OpenSearch Architecture
+* Review Requested Changes & Bugs
+* Q&A
 
-## Review of the **opensearch architecture** underlying the registry
+Meeting Recording: https://jpl.webex.com/jpl/ldr.php?RCID=cc0692edfd380707a6134a6b4ad0189b
+
+## Review of the Registry **OpenSearch Architecture**
 
 Cluster/scalable configuration (Jimmie), as fix for bug [#132](https://github.com/NASA-PDS/registry/issues/132)
 
@@ -9,7 +14,7 @@ A change of configuration is going to be done to use the 3 nodes of each OpenSea
 Jimmie is going to contact each discipline node to schedule the upgrade. The upgrade for GEO node is on-going. None of the other node reached a volume limit.
  
  
-## Requested changes & bugs
+## Review Requested Changes & Bugs
 
 ### Delete bundle
 
@@ -33,13 +38,19 @@ Dashboards/requests:
 
 
 
-**Dan:** what to do when products are superseeded and the artifacts are moved from one location to another.
+**Dan:** what to do when products are superseded and the artifacts are moved from one location to another.
 
 **Answer:** change the path directly in the OpenSearch database or re-ingest all the label updated with new path. If the artifacts are offline we would need a splash page telling that the data is now offline.
 
 
 
-**Pat:**: is there a superseeded or offline archive status
+**Pat:**: is there a superseded or offline archive status
 
 **Answer:** not yet. That would need a discussion with the DDWG.
+
+## EN Actions
+* Jimmie is going to contact each discipline node to schedule registry upgrade for B13.0
+* EN to provide Matt T. with example of querying for all products that reference a particular product LID
+* Review and revise B13.1 plans based upon feedback and inputs from group
+
  
