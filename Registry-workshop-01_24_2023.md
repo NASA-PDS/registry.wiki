@@ -1,9 +1,11 @@
 ## Agenda:
-* Review of the Registry **OpenSearch Architecture
-* Review Requested Changes & Bugs
+* New dashboards for Discipline Node data managers
+* New versions of harvest and registry-mgr
+* Status of the registry deployments
+* Next build plan
 * Q&A
 
-Meeting Recording: https://jpl.webex.com/jpl/ldr.php?RCID=cc0692edfd380707a6134a6b4ad0189b
+Meeting Recording: TO BE COMPLETED
 
 ## Review of the Registry **OpenSearch Architecture**
 
