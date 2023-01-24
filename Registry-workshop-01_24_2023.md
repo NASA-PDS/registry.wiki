@@ -15,8 +15,11 @@ Column kibana.
 
 For example https://search-geo-prod-6iz6lwiw6luyffpsq52ndsrtbu.us-west-2.es.amazonaws.com/_dashboards
 
+You need to access the dashboard from an IP whitelisted to access the Registry OpenSearch.
+
 Add requests for dashboards to https://github.com/NASA-PDS/archive-analytics
 
+You can also edit the dashboard yourself using the edit button at the upper-right of the screen.
 
 ## New versions of harvest and registry-mgr
 
