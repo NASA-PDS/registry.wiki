@@ -40,6 +40,7 @@ Known bugs:
 
 Which are both linked to the management of the latest/all vid: the solution is about to be deployed in production.
 
+- https://github.com/NASA-PDS/registry-api/issues/229 which has been translated into a feature request to enable to flush the caches.
 
 ## Next build plan
 
