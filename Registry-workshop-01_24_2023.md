@@ -7,58 +7,40 @@
 
 Meeting Recording: TO BE COMPLETED
 
-## Review of the Registry **OpenSearch Architecture**
+## New dashboards for Discipline Node data managers
 
-Cluster/scalable configuration (Jimmie), as fix for bug [#132](https://github.com/NASA-PDS/registry/issues/132)
+See https://github.com/NASA-PDS/registry/wiki/Registry-Workshop-06_28_2022#check-your-access-to-your-opensearch-database
 
-A change of configuration is going to be done to use the 3 nodes of each OpenSearch database (one for each discipline node).
+Column kibana.
 
-Jimmie is going to contact each discipline node to schedule the upgrade. The upgrade for GEO node is on-going. None of the other node reached a volume limit.
- 
- 
-## Review Requested Changes & Bugs
+For example https://search-geo-prod-6iz6lwiw6luyffpsq52ndsrtbu.us-west-2.es.amazonaws.com/_dashboards
 
-### Delete bundle
-
-[#52](https://github.com/NASA-PDS/registry-mgr/issues/52)
-
-### Archive status management:
-
-Bug on update: [#118](https://github.com/NASA-PDS/registry/issues/118)
-
-Update by package-id: [#131](https://github.com/NASA-PDS/registry/issues/131)
-
-Dashboards/requests:
-- [#135](https://github.com/NASA-PDS/registry/issues/135)
-- [#130](https://github.com/NASA-PDS/registry/issues/130)
-
-## Other Q&A
-
-**Matt:** request on all entries referring to a specific LID. 
-
-**Answer:** The following API request enable this, `urn:nasa:pds:context:investigation:mission.orex` being the LID which references are searched for:
-
-```
-curl --get 'https://pds.nasa.gov/api/search/1.0/products' \
-    --data-urlencode 'limit=200' \
-    --data-urlencode 'q=((pds:Internal_Reference.pds:lid_reference eq "urn:nasa:pds:context:investigation:mission.orex") or (pds:Internal_Reference.pds:lid_reference like "urn:nasa:pds:context:investigation:mission.orex::*"))' | json_pp
-
-```
+Add requests for dashboards to https://github.com/NASA-PDS/archive-analytics
 
 
-**Dan:** what to do when products are superseded and the artifacts are moved from one location to another.
+## New versions of harvest and registry-mgr
 
-**Answer:** change the path directly in the OpenSearch database or re-ingest all the label updated with new path. If the artifacts are offline we would need a splash page telling that the data is now offline.
+Follow instructions on https://nasa-pds.github.io/registry/install/tools.html
+
+Latest versions are:
+- harvest 3.7.4
+- registry-mgr 4.5.4
+
+Purpose: update of oddity on property management in registry where single valued properties are stored in string and multi-valued properties are stored in list at run time and independently of the property definition. Now all properties are stored in lists. See ticket [NASA-PDS/registry-common#29](https://github.com/NASA-PDS/registry-common/issues/29)
+
+## Status of the registry deployments
+
+All registries have been upgraded:
+- to make full use of the OpenSearch 3-node clusters available for each discipline node
+- to the latest API version
+
+Known bugs:
+- https://github.com/NASA-PDS/registry-api/issues/231
+- https://github.com/NASA-PDS/registry-api/issues/234
+
+Which are both linked to the management of the latest/all vid: the solution is about to be deployed in production.
 
 
+## Next build plan
 
-**Pat:**: is there a superseded or offline archive status
-
-**Answer:** not yet. That would need a discussion with the DDWG.
-
-## EN Actions
-* Jimmie is going to contact each discipline node to schedule registry upgrade for B13.0
-* EN to provide Matt T. with example of querying for all products that reference a particular product LID
-* Review and revise B13.1 plans based upon feedback and inputs from group
-
- 
+See roadmap
