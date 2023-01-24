@@ -5,7 +5,7 @@
 * Next build plan
 * Q&A
 
-Meeting Recording: TO BE COMPLETED
+Meeting Recording: https://jpl.webex.com/jpl/ldr.php?RCID=85ac070c1659954505a1b2c9e5cc948c
 
 ## New dashboards for Discipline Node data managers
 
