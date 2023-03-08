@@ -1,6 +1,6 @@
 ## Agenda:
 * Review of the Registry
-  ** OpenSearch Architecture
+  * OpenSearch Architecture
 * Review Requested Changes & Bugs
 * Q&A
 
