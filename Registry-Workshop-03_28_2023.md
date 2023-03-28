@@ -25,5 +25,13 @@ Otherwise consolidations related to operations and documentation, CICD related i
 
 ## Q&A
 
+Mark is asking for an update on a LDD ticket
+
+Mark email on unexpected search result in the API, especially with the `like` operator. This needs to be tested by Engineering Node.
+
+Ann is asking about the management of aliases of target names. Some names have collisions (e.g. Shoemaker) can be craters, comet/asteroid or spacecraft.
+
+
+
 
 
