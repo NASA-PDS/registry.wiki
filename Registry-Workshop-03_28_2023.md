@@ -7,8 +7,17 @@ Meeting Recording: TBC
 
 ## Development status
 
-- Indexing issue on SBN-PSI node
+No development except:
+- Consider all property values in XML label as String by default: https://github.com/NASA-PDS/registry-common/pull/33
 - To compare Bundles/Collections in Legacy Registry vs. New Registry (To Be Done)
+
+Otherwise more operations and documentation, CICD related issues:
+
+- Indexing issue on SBN-PSI node
+- Minor documentation updates
+- Specific effort on having our Integration & Testing effort done at the end of each build (now for Build 13.1) being integrated in the Development workflow, by automating tests. See jenkins (JPL internal): https://pds-jenkins.jpl.nasa.gov/ and staging server: https://pds-dev-registry.jpl.nasa.gov/
+
+
 
 ## Q&A
 
