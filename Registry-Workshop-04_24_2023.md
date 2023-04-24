@@ -9,6 +9,9 @@ Meeting Recording: To Be Added
 
 Build 13.1 releases:
 
+The software summary provides the latest stable version publish for build 13.1, see https://nasa-pds.github.io/releases/13.1/index.html
+
+
 
 Main new features:
 
@@ -17,11 +20,6 @@ Main new features:
 
 ## Q&A
 
-Mark is asking for an update on a LDD ticket
-
-Mark email on unexpected search result in the API, especially with the `like` operator. This needs to be tested by Engineering Node.
-
-Ann is asking about the management of aliases of target names. Some names have collisions (e.g. Shoemaker) can be craters, comet/asteroid or spacecraft.
 
 
 
