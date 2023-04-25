@@ -34,6 +34,15 @@ EN will look into that.
 We can also try to have a search API to get the CSV.
 
 
+Matt is asking on the status of the bug fix on deep-archive and registry-api
+
+Matt also asked about the status of the ingestion of product (e.g. ISS User guide)
+
+Dan had a time out on ingestion, he will share a screenshot of the error with EN.
+
+
+
+
 
 
 
