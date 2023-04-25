@@ -19,12 +19,14 @@ Registry-api is deployed in a stage venue: https://pds.nasa.gov/api/search-en-ga
 
 api client and specification need to be released
 
-
+add registry-dashboard to software summary
 
 
 
 
 ## Q&A
+
+
 
 
 
