@@ -15,6 +15,11 @@ New features can be seen in the release notes.
 
 Registry-api is deployed in a stage venue: https://pds.nasa.gov/api/search-en-gamma/1/
 
+1 pending ticket https://github.com/NASA-PDS/registry/issues/191
+
+api client and specification need to be released
+
+
 
 
 
