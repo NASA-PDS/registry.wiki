@@ -26,6 +26,16 @@ add registry-dashboard to software summary
 
 ## Q&A
 
+Dan needs on the Node Operator dashboards:
+- sort by ops:Label_File_Info/ops:file_ref
+- download as CSV fro dashbaord
+
+EN will look into that.
+We can also try to have a search API to get the CSV.
+
+
+
+
 
 
 
