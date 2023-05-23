@@ -8,8 +8,15 @@ Meeting Recording: To Be Added
 
 ## Review feedback on new API beta deployment
 
+Presentation through the swagger UI.
+
+Ann says we should add `ancillaries` and `context` to the product classes in /classes endpoint.
+
+Ann also says we should register the mime type which are specific to PDS.
 
 ## Review current status and plans
+
+For robustness, an and Ann say we should track the time the first time a product has been made public.
 
 
 ## Review new requirement for tracking unlabeled compressed observational products.
