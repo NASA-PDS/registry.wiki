@@ -31,3 +31,5 @@ Jordan presents how EN could handle them.
 
 
 Matt is telling that they use PDS3 index files for OPUS and if Engineering Node is working on it, they will be happ to be informed.
+
+Pat is asking for updates on ticket https://github.com/NASA-PDS/registry-dashboards/issues/30 . Jordan will answer, it is a bit complicated so this ticket is in our backlog.
