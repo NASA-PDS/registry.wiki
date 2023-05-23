@@ -10,7 +10,7 @@ Meeting Recording: To Be Added
 
 Presentation through the swagger UI.
 
-Anne says we should add `ancillaries` and `context` to the product classes in /classes endpoint.
+Anne says we should add `ancillaries` and `contexts` to the product classes in /classes endpoint.
 
 Anne also says we should register the mime type which are specific to PDS.
 
