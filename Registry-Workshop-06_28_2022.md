@@ -43,7 +43,7 @@ Enter host password for user 'tloubrieu_en':
 }
 ```
 
-OpenSearch Endpoints:
+#### OpenSearch Endpoints
 
 | Node | OpenSearch URI | OpenSearch Dashboard URI (aka [Kibana](https://aws.amazon.com/opensearch-service/the-elk-stack/kibana/)) |
 |------|----------------|---------------------------------------|
