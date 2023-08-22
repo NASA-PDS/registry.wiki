@@ -19,27 +19,37 @@ Meeting Recording: To Be Added
 
 ## Questions
 
+### Visualization of metadata in the API (e.g. json is not easy to read) (In-Sook)
 
-* Visualization of metadata in the API (In-Sook):
-  The user visualization of data is going to be developed as part of the web modernization effort.
-  We also want to develop a basic html view (with no stype) from the API for users to be able to visualize the metadata in a friendly way. Ticket created https://github.com/NASA-PDS/registry-api/issues/374
+The user visualization of data is going to be developed as part of the web modernization effort.
 
-* How the disk space currently happening on the multi-domain setup will be managed in the multitenant registry (Pat):
-  We are thinking of using the serveless OpenSearch option which enables auto-scaling (e.g. add automatically resources to the cluster when needed).
+We also want to develop a basic html view (with no stype) from the API for users to be able to visualize the metadata in a friendly way. Ticket created https://github.com/NASA-PDS/registry-api/issues/374
 
-* Pretty print from command line without json_pp --> argument of the API to pretty print (Ann):
-  Ticket has been created https://github.com/NASA-PDS/registry-api/issues/372
+As a reminder, the API (Application Programming Interface) is meant for machine to machine interface so the human friendly vizualization will not be developed in this component.
 
-* Request to enable selection of the format from an URL parameter (Dan):
-  Ticket has been created https://github.com/NASA-PDS/registry-api/issues/371 
 
-* Status of the request to have q parameter on members end-point (Dan):
-  See ticket https://github.com/NASA-PDS/registry-api/issues/353
+### How the disk space currently happening on the multi-domain setup will be managed in the multitenant registry (Pat):
 
-* Metrics for annual report and later (Ann):
-  Ticket created https://github.com/NASA-PDS/registry-api/issues/373
+We are thinking of using the serveless OpenSearch option which enables auto-scaling (e.g. add automatically resources to the cluster when needed).
 
-* Should we use the statistics on the volume of the labels to plan the space, costs (could be done as part of the review of mission) (Ann):
-  Currently we can use the autoscaling options to adapt the computing resources to the needed labels but in the future we might need metrics with statistics on the number and size of the labels per mission to estimate and plan the associated costs.
+### Pretty print from command line without json_pp --> argument of the API to pretty print (Ann):
+
+Ticket has been created https://github.com/NASA-PDS/registry-api/issues/372
+
+### Request to enable selection of the format from an URL parameter (Dan):
+
+Ticket has been created https://github.com/NASA-PDS/registry-api/issues/371 
+
+### Status of the request to have q parameter on members end-point (Dan):
+
+See ticket https://github.com/NASA-PDS/registry-api/issues/353
+
+### Metrics for annual report and later (Ann):
+
+Ticket created https://github.com/NASA-PDS/registry-api/issues/373
+
+### Should we use the statistics on the volume of the labels to plan the space, costs (could be done as part of the review of mission) (Ann):
+
+Currently we can use the autoscaling options to adapt the computing resources to the needed labels but in the future we might need metrics with statistics on the number and size of the labels per mission to estimate and plan the associated costs.
 
 
