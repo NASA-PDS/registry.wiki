@@ -10,5 +10,8 @@ Dan questions:
 - Access to legacy Dashboards: thre are going to be access read-only by the Discipline Node managers.
 - Delete: registry-manager options need to be documented.
 
+2 Q&A:
+- Time out for ATM and GEO: time out are server side. Now EN work on availability of the OpenSearch cluster. Eventually harvest will retry and fail more gracefully if OpenSearch is not available.
+
 
 
