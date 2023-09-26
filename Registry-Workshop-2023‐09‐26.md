@@ -4,3 +4,11 @@
 
 Meeting Recording: To Be Added
 
+1. Plan:
+Dan questions:
+- Helpers for the API: collect use case during the coming build
+- Access to legacy Dashboards: thre are going to be access read-only by the Discipline Node managers.
+- Delete: registry-manager options need to be documented.
+
+
+
