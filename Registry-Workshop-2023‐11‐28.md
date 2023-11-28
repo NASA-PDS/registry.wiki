@@ -14,4 +14,4 @@ The agenda is:
 Next workshop is in January 23rd at 10:05 AM PDT. 
 
 
-Recording: TBD
+Recording: https://jpl.webex.com/jpl/ldr.php?RCID=0708f8c791f729381fe5dbca159669a7
