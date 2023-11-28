@@ -6,3 +6,6 @@ The agenda is:
    - GEO/Dan's ticket https://github.com/NASA-PDS/harvest/issues/141
    - How to retrieve not loaded products from a collection ? PSA/Jose
 * Q&A
+
+
+Recording: TBD
