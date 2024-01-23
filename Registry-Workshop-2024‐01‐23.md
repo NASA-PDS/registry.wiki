@@ -4,6 +4,8 @@
 
 Meeting Recording: 
 
+Current Plans: https://github.com/orgs/NASA-PDS/projects/5
+
 # Development
 
 - progress on multi-tenant opensearch configuration on MCP
