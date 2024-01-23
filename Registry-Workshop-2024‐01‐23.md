@@ -36,7 +36,7 @@ It is the legacy registry managed by Richard Chen at Engineering Node. The legac
 
 * Some products are in `lean resolution` status, when we loaded it but we know the product needs update. The definition of archive status is extensible but there is not standard/agreement on what it is. So far we manage the information useful for the registry to handle the publication of the products (`staged`, `archived`, `certified`).
 
-* tickets of Pat on harvest. Jordan is going to triage them.
+* Tickets of Pat on harvest. Jordan is going to triage them.
 
 
 
