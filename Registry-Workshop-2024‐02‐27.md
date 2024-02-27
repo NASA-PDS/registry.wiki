@@ -26,4 +26,14 @@ Answer: The bugs need to be fixed as soon as possible with limited resources.
 Question from Melody: is there anything specific to be done for individual investigations to be done ?
 Answer: no, the same process applies.
 
+Question from Ann: Could we use the archive status update to trigger the release note.
+Answer: Yes but that will not happen soon.
+
+
+
+
+# Q&A
+
+
+
 
