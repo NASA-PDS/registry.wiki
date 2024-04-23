@@ -16,7 +16,10 @@ Status:
 - sweeper upgrade started
 
 Plan:
-
+- migration in production will start early in May
+- that will include downtime:
+     - no more data loaded on current service until new harvest is released by EN and deployed by DN
+     - API to access the registry might have downtime as well and be gradually migrated (e.g. first simple search, then membership...)
 
 
 # Q&A
