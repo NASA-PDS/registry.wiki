@@ -18,5 +18,34 @@ Harvest/registry-manager is migrated but needs to be tested.
 
 Validate-refs is being upgraded now.
 
-Command line tool
+Command line tool 
+
+Dashboards (kibana), to be planned, important for GEO node.
+
+Deployment of the partial API is planned by the end of this week.
+Harvest/regsitry-mgr should be available for nodes to upload new products in 3 weeks from now.
+
+
+Track progress of long harvest in the dashboard could be done.
+Nucleus is another solution which will provide progress tracking when used.
+Nucleus is going to be released for SBNPSI/Catalina Sky Survey shortly. Next we will work on Atlas datasets.
+Anne mention Rosetta has a couple of big datasets which will require progress monitoring.
+
+
+
+## QA
+
+Anne asks when the new registry will be used by the web modernization for search. Jordan answers that that work will start during Summer to have a text search prototyped.
+
+
+
+
+
+
+
+
+
+
+
+
 
