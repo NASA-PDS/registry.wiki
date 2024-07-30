@@ -1,4 +1,5 @@
-- Updated status
+# Agenda:
+- Updated status https://docs.google.com/presentation/d/150w6elRP0EdqThC7kHqlGn4in_5hTWMerUR1Bvd4xb0/edit#slide=id.g276d1bfd058_0_6
 - Registry tools SNAPSHOT versions for beta test:
     - harvest
     - registry-mgr
