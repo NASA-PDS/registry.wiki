@@ -12,5 +12,6 @@ architecture link: https://lucid.app/publicSegments/view/599c01c5-f860-4ed5-9e8b
 See interim manual https://docs.google.com/document/d/12W1DyaRYh4yYnw4p_-qFLQ0kmn_w14Sr/edit?usp=sharing&ouid=112791254659866028644&rtpof=true&sd=true
 
 - Next steps
+- Q&A
 
 
