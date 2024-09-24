@@ -110,7 +110,7 @@ Pulling LDD when 404 dialogue with GEO
 
 ## Q&A
 
-Irma Trejo is volunteer to use the registry. Thomas will send her the information package to start using the registry and a new username and password.
+Irma Trejo (ATM node) volunteers to use the registry. Thomas will send her the information package to start using the registry and a new username and password.
 
 
 ### Steps before opening to more users
