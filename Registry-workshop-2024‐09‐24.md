@@ -9,7 +9,7 @@
 
 ## Per node status
 
-- IMG: change passowrd date expired, account re-created last week
+- IMG: change password date expired, account re-created last week
 - PSA: account work, not feedback for a few weeks now
 - SBN: setting up Dev environment for tests
 - GEO: harvest works successfully as well as status queries with registry-client. Experimenting now with parallel jobs.
@@ -85,7 +85,7 @@ https://github.com/NASA-PDS/registry/issues/323
 
 The software has been thoroughly tested by Engineering node, and is deployed in production, ready for beta test.
 
-However we understand that you might want to test in a different environment, 2 options:
+However, we understand that you might want to test in a different environment, 2 options:
   - short term: if you have access to JPL VPN, Dev environment
   - mid-term: deployment of a Test instance.
 
@@ -105,7 +105,19 @@ We will have a new release of harvest shortly and already loaded product will be
 
 GEO harvest logs
 
+Pulling LDD when 404 dialogue with GEO
 
 
 ## Q&A
+
+Irma Trejo is volunteer to use the registry. Thomas will send her the information package to start using the registry and a new username and password.
+
+
+### Steps before opening to more users
+
+- wait for the next harvest release to open the registry for more users.
+- improve the documentation wherever needed (see above).
+
+
+
 
