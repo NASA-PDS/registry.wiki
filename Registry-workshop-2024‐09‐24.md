@@ -10,14 +10,14 @@
 ## Per node status
 
 - IMG: change passowrd date expired, account re-created last week
-- PSA: account work, not feedback for a few weeks nows
+- PSA: account work, not feedback for a few weeks now
 - SBN: setting up Dev environment for tests
 - GEO: harvest works successfully as well as status queries with registry-client. Experimenting now with parallel jobs.
 
 
 ## Overall lessons learned:
 
-### Issue with the change password link in a interim manual 
+### Issue with the change password link in an interim manual 
 
 Fixed
 
@@ -25,13 +25,26 @@ Fixed
 
 Need to add details/warning in the user's manual.
 
-### Expiration of the change password, 7 days
+### Expiration of the temporary password, 7 days
 
 Adapt the validity period ? Add something in the manual, in the email ?
 
+Ideas: 
+* synchronize information sending with Node activity.
+* increase the expiration period to adapt the schedule of the nodes
+
+### Security of the information communication
+
+To be discussed with JPL SA's.
+
+Ideas:
+- don't send the username together with the password
+- rotate passwords and communicate when it is going to expire
+
+
 ### Order of sections in the manual
 
-Need to revise the organization of the manual
+Need to revise the organization of the manual.
 
 
 ### Issue with web application firewall blocking access
@@ -40,7 +53,7 @@ Fixed for short term, all beta-tester node can access in production.
 
 For mid-term, the AWS configuration will be streamlined to simplify the configuration, especially, have a single place to configure the IPs.
 
-### registry-client on-boarding
+### Registry-client on-boarding
 
 Required prior knowledge on the OpenSearch API.
 
@@ -48,11 +61,12 @@ Examples with registry-client:
 * use file for query, especially in windows: 
 * filters, 
 * pagination
-* property names and distinct values.
+* property names (to be done)
+* distinct values
 
 Short term solution: 101 support for now
 
-Longer term:
+Mid-term:
 
 Have a better documentation with query templates.
 
@@ -88,6 +102,8 @@ We will have a new release of harvest shortly and already loaded product will be
 
 
 ## Other feedback
+
+GEO harvest logs
 
 
 
