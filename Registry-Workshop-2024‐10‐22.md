@@ -17,6 +17,14 @@ Recording to be added ...
 * Fix node property values. They were inconsistent with the previously loaded products, node in harvest configuration becomes obsolete
 * Registry manager inline help
 
+
+## New releases for the tools
+
+* harvest 4.0.3
+* registry manager 5.0.2
+* registry-client 0.3.0
+
+
 ## Known issues or foreseen improvements:
 * https://github.com/NASA-PDS/harvest/issues
 * https://github.com/NASA-PDS/registry-mgr/issues
@@ -26,15 +34,6 @@ Recording to be added ...
 * https://github.com/NASA-PDS/registry-api/issues
 * https://github.com/NASA-PDS/registry/issues
 
-
-
-New releases for the tools
-
-* harvest 4.0.3
-* registry manager 5.0.2
-* registry-client 0.3.0
-
-Fixes:
 
 
 
