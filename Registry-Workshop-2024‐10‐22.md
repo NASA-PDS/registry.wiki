@@ -18,13 +18,13 @@ Recording to be added ...
 * Registry manager inline help
 
 ## Known issues or foreseen improvements:
-https://github.com/NASA-PDS/harvest/issues
-https://github.com/NASA-PDS/registry-mgr/issues
-https://github.com/NASA-PDS/registry-common/issues
-https://github.com/NASA-PDS/registry-client/issues
-https://github.com/NASA-PDS/registry-sweepers/issues
-https://github.com/NASA-PDS/registry-api/issues
-https://github.com/NASA-PDS/registry/issues
+* https://github.com/NASA-PDS/harvest/issues
+* https://github.com/NASA-PDS/registry-mgr/issues
+* https://github.com/NASA-PDS/registry-common/issues
+* https://github.com/NASA-PDS/registry-client/issues
+* https://github.com/NASA-PDS/registry-sweepers/issues
+* https://github.com/NASA-PDS/registry-api/issues
+* https://github.com/NASA-PDS/registry/issues
 
 
 
