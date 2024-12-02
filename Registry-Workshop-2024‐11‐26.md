@@ -16,7 +16,7 @@ Options on harvest on product **missing LDDs**:
   - not index the fields which are undefined
   - index them with default type
 
-Need discussion in ENG node.
+Need discussion in ENG node, see https://github.com/NASA-PDS/harvest/issues/204.
 
 Question from Anne: What should be done when a new LDD is published or updated (new classes/attributes or types) ? See concrete existing missions (Lucy, New Horizons)
 
