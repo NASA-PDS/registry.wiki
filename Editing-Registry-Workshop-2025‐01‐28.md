@@ -1,0 +1,17 @@
+- development status on the registry service and tools:
+   - new releases 
+[Harvest Version 4.0.5](https://github.com/NASA-PDS/harvest/releases/tag/v4.0.5)
+[Registry Manager Version 5.0.4](https://github.com/NASA-PDS/registry-mgr/releases/tag/v5.0.4)
+ 
+What’s New?
+This release includes enhancements to the registry-common library, which implements the OpenSearch database connection. Key improvements include:
+By default harvest does not overwrite pre-loaded products (regression fix)
+Registry-manager set-archive-status on bundle or collection updates all the product members (regression fix)
+Optimized error handling of non-published LDD (for performance): products are loaded but unknown fields will not be searchable until the LDD is published.
+Improved logs and summary reporting.
+
+Other fixes, since:
+   - harvest summary counts
+   - registry-mgr arguments
+
+- Questions & Answers.
