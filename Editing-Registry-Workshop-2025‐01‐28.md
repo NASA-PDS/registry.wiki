@@ -36,3 +36,5 @@ Indexing of the full xpath design need to be provided to the node this Summer fo
 
 distance[<target>]< XX
 
+Plan the dahsboard development: https://github.com/NASA-PDS/registry/issues/323
+
