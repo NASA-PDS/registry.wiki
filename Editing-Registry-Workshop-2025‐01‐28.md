@@ -19,11 +19,11 @@ This release includes enhancements to the registry-common library, which impleme
 ## Other updates
 
 peppi and jupyter-notebooks:
-https://nasa-pds.github.io/peppi/
-https://github.com/NASA-PDS/search-api-notebook/
+* https://nasa-pds.github.io/peppi/
+* https://github.com/NASA-PDS/search-api-notebook/
 
 ### Nodes status
-
+Number of bundles per discipline node for the latest months:
 <img width="1300" alt="image" src="https://github.com/user-attachments/assets/b5aed160-ff3c-47c7-b086-40093f0e0548" />
 
 
@@ -31,9 +31,10 @@ https://github.com/NASA-PDS/search-api-notebook/
 
 Question on set-archive-status on bundle or collection without impacting the product members, for efficiency purpose.
 Work-around suing the harvest status option.
+
 To Be Checked by EN:
 * EN could add a flag in registry-mgr to override the default behavior
-* EN need to double check that havest with status option does not override the status of pre-loaded products in a bundle or collection.
+* EN need to double check that harvest with status option does not override the status of pre-loaded products in a bundle or collection.
 
 The counts made with registry-client in the opensearch database are not immediately up to date after harvest.
 Question could we know when the dta is going to be fully indexed.
