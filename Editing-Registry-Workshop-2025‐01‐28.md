@@ -44,3 +44,5 @@ distance[<target>]< XX
 
 Plan the dahsboard development: https://github.com/NASA-PDS/registry/issues/323
 
+Change color scheme for product counts and change y-axis to linear scale.
+
