@@ -32,3 +32,7 @@ To Be Checked by EN:
 The counts made with registry-client in the opensearch database are not immediately up to date after harvest.
 Question could we know when the dta is going to be fully indexed.
 
+Indexing of the full xpath design need to be provided to the node this Summer for the discipline node to be able to write their proposals. The plan should be written by EN during next build. An example use case would be: select the products according to the distance to a given target.
+
+distance[<target>]< XX
+
