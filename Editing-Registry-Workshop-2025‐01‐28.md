@@ -16,4 +16,9 @@ This release includes enhancements to the registry-common library, which impleme
    - harvest summary counts
    - registry-mgr arguments
 
+### Nodes status
+
+<img width="1300" alt="image" src="https://github.com/user-attachments/assets/b5aed160-ff3c-47c7-b086-40093f0e0548" />
+
+
 ## Questions & Answers.
