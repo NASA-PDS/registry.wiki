@@ -28,3 +28,7 @@ Work-around suing the harvest status option.
 To Be Checked by EN:
 * EN could add a flag in registry-mgr to override the default behavior
 * EN need to double check that havest with status option does not override the status of pre-loaded products in a bundle or collection.
+
+The counts made with registry-client in the opensearch database are not immediately up to date after harvest.
+Question could we know when the dta is going to be fully indexed.
+
