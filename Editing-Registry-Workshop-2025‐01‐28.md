@@ -22,3 +22,9 @@ This release includes enhancements to the registry-common library, which impleme
 
 
 ## Questions & Answers.
+
+Question on set-archive-status on bundle or collection without impacting the product members, for efficiency purpose.
+Work-around suing the harvest status option.
+To Be Checked by EN:
+* EN could add a flag in registry-mgr to override the default behavior
+* EN need to double check that havest with status option does not override the status of pre-loaded products in a bundle or collection.
