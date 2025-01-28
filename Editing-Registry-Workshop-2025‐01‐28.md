@@ -1,5 +1,5 @@
-- development status on the registry service and tools:
-   - new releases 
+## development status on the registry service and tools:
+### new releases 
 [Harvest Version 4.0.5](https://github.com/NASA-PDS/harvest/releases/tag/v4.0.5)
 [Registry Manager Version 5.0.4](https://github.com/NASA-PDS/registry-mgr/releases/tag/v5.0.4)
  
@@ -10,8 +10,8 @@ Registry-manager set-archive-status on bundle or collection updates all the prod
 Optimized error handling of non-published LDD (for performance): products are loaded but unknown fields will not be searchable until the LDD is published.
 Improved logs and summary reporting.
 
-Other fixes, since:
+### Other fixes, since:
    - harvest summary counts
    - registry-mgr arguments
 
-- Questions & Answers.
+## Questions & Answers.
