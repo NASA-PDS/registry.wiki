@@ -4,6 +4,7 @@
 * [Registry Manager Version 5.0.4](https://github.com/NASA-PDS/registry-mgr/releases/tag/v5.0.4)
  
 **What’s New?**
+
 This release includes enhancements to the registry-common library, which implements the OpenSearch database connection. Key improvements include:
 
 * By default harvest does not overwrite pre-loaded products (regression fix)
