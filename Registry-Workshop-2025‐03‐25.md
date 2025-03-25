@@ -11,5 +11,6 @@ See for details https://github.com/NASA-PDS/registry-sweepers
 
 
 ## Q&A
-
+- need to watch the memory resources required by sweeper, 16Gb, 32 Gb how is it going to scale when there is more data in OpenSearch. Question for Alex when he is back
+- add the beta web site search on the legacy web site search.
 
