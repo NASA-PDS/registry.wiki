@@ -22,11 +22,11 @@ Anwers:
 - EN is aware that the registry is being used more, as it should and is prepared to react quickly to new resources challenges.
 - EN might need to implement a fair API to allocate computing resource for indexing equally for all nodes.
 
-# Cognito user authentication upgrde
+## Cognito user authentication upgrde
 
 Nodes have been informed of the update done last Friday.
 
-# Alternate data file paths
+## Alternate data file paths
 
 - Here is the parent theme for this task:  https://github.com/NASA-PDS/registry/issues/266
 
