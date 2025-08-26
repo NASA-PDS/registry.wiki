@@ -25,6 +25,10 @@ Motivation:
 Dan asks if other fields are impacted
 Other fields are impacted for the same cause as family_name, e.g. given_name, that will be solved. There might be other causes for not typing properties. That needs to be investigated with Sweeper. To be confirmed with Alex Dunn.
 
+Pat asks about 2 issues:
+- sweeper running again, it is preventing deep archive from running. Answer: Alex works on a fix for a bug found last week.
+- harvest leap second, still not working: https://github.com/NASA-PDS/registry/issues/404
+
 
 
 
