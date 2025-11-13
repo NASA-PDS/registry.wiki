@@ -1,7 +1,18 @@
 # OpenSearch Document structure (flat version)
 
-All the field values in opnesearch are stored as list, except:
-To Be Completed
+In in opensearch, all the product's field values are stored as lists, except:
+* "lid",
+* "vid",
+* "lidvid",
+* "title",
+* "product_class",
+* "_package_id"
+
+The following field should be a list, as a result of legacy development:
+*     "ops:Tracking_Meta/ops:archive_status"
+
+Registry-sweeper/repair-kit is in charge of fixing the OpenSearch document fields which do not follow this rule. This happens regularly because of mis-handling of the list/scalar status in past version of harvest.
+
 
 
 # On bundle and collection hierarchy
