@@ -12,4 +12,4 @@ Developers tips are gathered [here](https://github.com/NASA-PDS/registry/wiki/De
 
 **Design material**
 
-Design material can be found there.
+Design material can be found [there](https://github.com/NASA-PDS/registry/wiki/Design-material).
