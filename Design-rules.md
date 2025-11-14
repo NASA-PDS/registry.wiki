@@ -17,7 +17,11 @@ Registry-sweeper/repair-kit is in charge of fixing the OpenSearch document field
 
 # On bundle and collection hierarchy
 
-To be completed
+The releationships bundles-collections or collections-observational_products is sometimes managed as LID instead of full LIDVID in the PDS4 labels.
+
+Harvest requires in these cases some logic to create the relationship in OpenSearch.
+
+_To Be Completed_ 
 
 
 # null string value
