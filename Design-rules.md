@@ -25,10 +25,12 @@ To be completed
 To match with the OpenSearch schema rules, in a few cases absent values are coded as null strings:
 
 This field is null when it is not superseeded by any other product:
+
 `"ops:Provenance.ops:superseded_by": ["null"],`
 
 
 
 This field is null because it has ben deprecated:
+
 `"ops:Provenance.ops:registry_sweepers_provenance_version": ["null"],`
 
