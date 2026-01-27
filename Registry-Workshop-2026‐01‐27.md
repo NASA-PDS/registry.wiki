@@ -1,6 +1,6 @@
 # Agenda
 
-- Development status:
+
     - operation status:
          - around 12/15 a new version of sweeper was deployed, objective was to simplify requirements (drop the bundle-observational relationships) so to be able to process the PSA node.
 
