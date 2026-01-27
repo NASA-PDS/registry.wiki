@@ -7,6 +7,7 @@
          - we missed to communicate internally/understand that sweeper is going to run on all the products
          - we left for winter break with new sweepers scheduled on all full nodes every 2 hours
          - when we went back the registry was down
+         - big queries to be avoided
          - it took one more week to understand what the issue was
          - we reverted to previous version
     - other development tasks, plan:
