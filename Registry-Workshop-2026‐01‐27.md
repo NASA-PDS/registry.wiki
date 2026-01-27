@@ -21,7 +21,7 @@
 - does deep-archive use pagination properly ?
 - registry-client 10,000 per page, and selected fields, should be work
 - pagination requires sorting, in this case on harvest_time, "_id", EN needs to check on what is the optimal sorting argument for pagination.
-
+- Dan GEO/Thomas EN will iterate on the collection membership glitch.
 
 
 
