@@ -1,7 +1,7 @@
 
 # Agenda
-Metrics review
-Q&A
+* Metrics review
+* Q&A
 
 
 # Metrics review
