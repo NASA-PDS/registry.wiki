@@ -26,3 +26,9 @@ The 2 latter objectives might be released together in a couple of months.
 
 * 429 errors in the API
 * Status reports —> Jordan’s training
+
+
+# Status report
+
+All bundles and collection must be loaded in both legacy registry (github ticket with Richard) and in the OpenSearch registry using harvest.
+
