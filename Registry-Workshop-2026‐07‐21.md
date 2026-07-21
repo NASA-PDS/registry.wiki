@@ -1,0 +1,23 @@
+# Agenda
+
+* Engineering Node status
+* Node Status Report training
+* Q&A
+
+#  Engineering Node status
+
+## 3 main on going actions
+
+* Automate deployment toward continuous deployment (this week or next one)
+* Managed opensearch instead of serverless for cost efficiency
+* Structured registry for better actionability, with exact/full property path instead of flattened
+
+
+The 2 latter objectives might be released together in a couple of months.
+
+
+## Other on going actions
+
+* more controls on properties with latest harvest stable version
+* 429 errors in the API
+* Status reports —> Jordan’s training
