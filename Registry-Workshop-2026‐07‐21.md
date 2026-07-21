@@ -1,7 +1,7 @@
 # Agenda
 
 * Engineering Node status
-* Node Status Report training
+* [Node Status Report training](https://docs.google.com/presentation/d/1f_zQpMMY14PVZsILG87KE_3G-ee96WKH/edit?usp=drive_link&ouid=111291853515250351941&rtpof=true&sd=true)
 * Q&A
 
 #  Engineering Node status
