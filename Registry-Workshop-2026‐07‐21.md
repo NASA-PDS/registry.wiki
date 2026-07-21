@@ -19,9 +19,9 @@ The 2 latter objectives might be released together in a couple of months.
 ## Other on going actions
 
 * more controls on properties with latest harvest stable version:
-    - there is a --force option to ignore the LDD controls blocking the product in harvest. Use it only if:
-         - the product is superseeded
-         - or product is the latest and you validated with Engineering Node that there is not other work-around.
+    - there is a `--force` option to ignore the LDD controls blocking the product in harvest. Use it only if:
+         - the product is **superseeded**
+         - **OR** product is the latest and you **validated with Engineering Node** that there is not other work-around.
 
 
 * 429 errors in the API
