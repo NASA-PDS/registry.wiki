@@ -4,3 +4,14 @@
 - Q&A
 
 # Notes
+
+## OPS LDD
+- Nodes need a clear way to understand and maintain these OPS metadata
+- OPS LDD is a front runner for having a location for supplemental metadata to be added in the registry besides the PDS4 label content.
+- ATM/SBN/IMG are interested in have their own metadata results stored in the registry.
+
+## Audit/Status
+
+
+
+
